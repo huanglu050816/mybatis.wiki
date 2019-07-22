@@ -12,8 +12,8 @@ public void commit(boolean required) throws SQLException {
     }
   }
  ``` 
-localCache 
-localOutputParameterCache,如果statementType是存储过程（callable）则缓存存在这个关键字里面
+* localCache 
+* localOutputParameterCache,如果statementType是存储过程（callable）则缓存存在这个关键字里面
  # 二级缓存（CachingExecutor）
 在config文件中配置
  ```
