@@ -28,5 +28,5 @@ configuration.setCacheEnabled(booleanValueOf(props.getProperty("cacheEnabled"), 
 ```
 <select id="save" parameterType="XX" flushCache="true" useCache="false">
 ``` 
-* 在select的mapper节点中，flushCache的默认值是false,useCache默认值是true,
-* 相反在其他类型的节点中 flushCache默认值是true，useCache的默认值是false.
+* 在select的mapper节点中，flushCache的默认值是false，useCache默认值是true，
+* 相反在其他类型的节点中，flushCache默认值是true，useCache的默认值是false。
