@@ -30,3 +30,4 @@ configuration.setCacheEnabled(booleanValueOf(props.getProperty("cacheEnabled"), 
 ``` 
 * 在select的mapper节点中，flushCache的默认值是false，useCache的默认值是true，
 * 相反在其他类型的节点中，flushCache的默认值是true，useCache的默认值是false。
+* 存储过程不支持二级缓存。
